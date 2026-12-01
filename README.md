@@ -5,6 +5,15 @@
 **AI/ML, MLOps & Full-Stack Developer**  
 Building interactive developer tools, production ML pipelines, DevOps workflows, and data analytics dashboards.
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+
 </div>
 
 ---
@@ -29,17 +38,9 @@ Building interactive developer tools, production ML pipelines, DevOps workflows,
 
 ---
 
-### 🛠️ Tech Stack
+### 🎯 Core Focus Areas
 
-- **Languages:** Python, JavaScript, SQL, HTML/CSS
-- **AI / ML & MLOps:** PyTorch, ONNX Runtime, FastAPI, Apache Airflow, Scikit-Learn, Jupyter
-- **Web & Databases:** React, Node.js, Express, MongoDB, Tailwind CSS, Flask
-- **DevOps & Analytics:** Docker, Jenkins, GitHub Actions, Git, Tableau
-
----
-
-<div align="center">
-
-![Asad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AsadLearns&show_icons=true&theme=tokyonight&hide_border=true)
-
-</div>
+- **AI / ML & MLOps:** Model training, ONNX/PyTorch serialization, FastAPI inference services, Airflow orchestration, and drift monitoring
+- **Full-Stack Web:** React, Node.js/Express, MongoDB, Tailwind CSS, and Generative AI integrations
+- **DevOps & CI/CD:** Docker containerization, Jenkins pipelines, and GitHub Actions automation
+- **Data Analytics:** Exploratory Data Analysis (EDA) and interactive business intelligence dashboards in Tableau
