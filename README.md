@@ -2,19 +2,23 @@
 
 # Hi, I'm Asad Jiwani 👋
 
-**AI/ML, MLOps & Full-Stack Developer**  
-Building interactive developer tools, production ML pipelines, DevOps workflows, and data analytics dashboards.
+**B.Tech. IT – Data Analytics @ MIT ADT University | AI/ML, MLOps, DevOps & Full-Stack Developer**  
+📍 Pune, Maharashtra, India
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asadjiwani-218b252ab)
+[![Tableau Public](https://img.shields.io/badge/Tableau%20Public-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/views/hhvfinalasad/Dashboard1)
+[![Email](https://img.shields.io/badge/Email-asadjiwani197%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asadjiwani197@gmail.com)
 
 </div>
+
+---
+
+### 🎓 About Me
+
+- 🎓 **Education:** B.Tech. IT – Data Analytics at **MIT School of Computing, MIT ADT University** (2023–2027)
+- 💼 **Experience:** Former **Data Analyst Intern** at **Prodigy Infotech Ltd.** (Jun 2025 – Jul 2025)
+- 🌱 **Focus:** Data Analytics, Business Intelligence (Tableau), MLOps, DevOps CI/CD, and Full-Stack Web Apps
+- 🎯 **Open to:** Off-campus opportunities in Data Analytics, Data Science, BI, MLOps/DevOps, and Software Engineering
 
 ---
 
@@ -30,6 +34,7 @@ Building interactive developer tools, production ML pipelines, DevOps workflows,
 
 ### 📊 Data Science & Tableau Analytics
 
+- **[Tableau Public Dashboard](https://public.tableau.com/views/hhvfinalasad/Dashboard1)** — Featured interactive Tableau Public visualization
 - **[tableau-population-demographics](https://github.com/AsadLearns/tableau-population-demographics)** — Population distribution & demographic breakdowns in Tableau
 - **[tableau-titanic-eda](https://github.com/AsadLearns/tableau-titanic-eda)** — Titanic dataset cleaning & survival EDA in Tableau
 - **[bank-marketing-decision-tree](https://github.com/AsadLearns/bank-marketing-decision-tree)** — Decision Tree Classifier for customer purchase prediction
@@ -38,9 +43,23 @@ Building interactive developer tools, production ML pipelines, DevOps workflows,
 
 ---
 
-### 🎯 Core Focus Areas
+### 🛠️ Tech Stack
 
-- **AI / ML & MLOps:** Model training, ONNX/PyTorch serialization, FastAPI inference services, Airflow orchestration, and drift monitoring
-- **Full-Stack Web:** React, Node.js/Express, MongoDB, Tailwind CSS, and Generative AI integrations
-- **DevOps & CI/CD:** Docker containerization, Jenkins pipelines, and GitHub Actions automation
-- **Data Analytics:** Exploratory Data Analysis (EDA) and interactive business intelligence dashboards in Tableau
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+
+</div>
